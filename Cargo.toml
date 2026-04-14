@@ -9,4 +9,4 @@ license = "MIT OR Apache-2.0"
 
 [dependencies]
 cursive = "0.18.0"
-rand = "0.8.5"
+rand = "0.9.3"
